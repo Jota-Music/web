@@ -14,6 +14,8 @@ export type CardKey =
 	| "player"
 	| "rooms"
 	| "media"
+	| "backups"
+	| "share"
 	| "privacy";
 
 export type AlsoKey =
@@ -22,11 +24,18 @@ export type AlsoKey =
 	| "languages"
 	| "playlists"
 	| "following"
+	| "compact"
+	| "discord"
+	| "selection"
+	| "backdrop"
+	| "cloud"
 	| "local";
 
-export type ShotKey = "search" | "rooms";
+export type ShotKey = "home" | "search" | "rooms";
 
 export type PointKey = "code" | "catchup" | "tune";
+
+export type BackupKey = "file" | "autosave" | "pass";
 
 export type RowKey = "linux" | "android" | "windows" | "macos";
 

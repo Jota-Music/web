@@ -53,23 +53,31 @@ export default {
 			},
 			youtube: {
 				title: "YouTube de primera clase",
-				body: "Busca vídeos, playlists y canales, guárdalos en tu estantería de inicio o pega un enlace para entrar directo. Corrige a mano cualquier coincidencia equivocada.",
+				body: "Busca vídeos, playlists y canales o pega un enlace. Inicia sesión dentro de la app para vídeos con restricción de edad y tus playlists privadas, o importa la sesión que tu navegador ya tiene. Si el audio no coincide, puedes corregirlo a mano.",
 			},
 			player: {
 				title: "Reproductor completo",
-				body: "Reproducir/pausar, avanzar, volumen, aleatorio y repetir, más una cola que puedes reordenar y recortar. Jota retoma donde lo dejaste tras reiniciar.",
+				body: "Reproducir/pausar, avanzar, volumen, aleatorio y repetir, más una cola que puedes reordenar y recortar. Jota precarga las siguientes canciones y retoma donde lo dejaste tras reiniciar.",
 			},
 			rooms: {
 				title: "Salas",
-				body: "Guarda una sala, mira quién está escuchando y sincroniza cola, reproducción, posición, aleatorio y repetición entre dispositivos a través de tu propio relay WebSocket.",
+				body: "Guarda una sala, mira quién está escuchando y sincroniza cola, reproducción, posición, aleatorio y repetición entre dispositivos a través de tu propio relay WebSocket. Cada sala conserva su contraseña y el token del relay, y Jota te avisa cuando la sala está llena o se va quien la aloja.",
 			},
 			media: {
 				title: "Controles multimedia nativos",
 				body: "Teclas multimedia y controles en la pantalla de bloqueo y las notificaciones, en escritorio y móvil.",
 			},
+			backups: {
+				title: "Tu biblioteca es un archivo",
+				body: "Exporta playlists, seguidos y canciones guardadas a un archivo JSON e impórtalo en otro dispositivo. El autoguardado escribe ese archivo en una carpeta o en Google Drive o Dropbox, y la autoimportación se queda con la copia más nueva.",
+			},
+			share: {
+				title: "Comparte un enlace",
+				body: "Copia el enlace de Spotify o YouTube de cualquier canción, playlist o álbum y pégalo en un chat. Cópialo en cualquier sitio y Jota te ofrece abrirlo, así que quien lo reciba aterriza en la misma página.",
+			},
 			privacy: {
 				title: "Privado por defecto",
-				body: "Los datos se quedan en local. Sin cuentas, sin telemetría, sin servidores de terceros: guarda el log de la app desde los ajustes cuando reportes un fallo.",
+				body: "Sin cuentas, sin telemetría, sin servidores de terceros. Guarda el log de la app desde los ajustes cuando reportes un fallo.",
 			},
 		},
 		also: {
@@ -78,13 +86,24 @@ export default {
 			languages: "Inglés y español",
 			playlists: "Playlists locales propias",
 			following: "Seguimiento entre fuentes",
-			local: "Los datos se quedan en local",
+			compact: "Reproductor compacto",
+			discord: "Presencia de Discord opcional",
+			selection: "Selección múltiple en playlists",
+			backdrop: "Fondo ambiental con el color de la portada",
+			cloud: "Autoguardado en Drive o Dropbox",
+			local: "Local por defecto",
 		},
 	},
 	tour: {
 		eyebrow: "En uso",
 		title: "Ábrela, busca, dale al play.",
 		shots: {
+			home: {
+				alt: "Inicio — playlists guardadas de Spotify y YouTube",
+				label: "Biblioteca",
+				title: "Todo lo que guardaste, en una pantalla.",
+				body: "Playlists guardadas, álbumes, seguidos y radios de canciones de Spotify y YouTube caen en la misma pantalla de inicio, así que la sesión arranca desde lo que ya tenías y no desde una búsqueda en blanco.",
+			},
 			search: {
 				alt: "Búsqueda en Spotify y YouTube",
 				label: "Búsqueda",

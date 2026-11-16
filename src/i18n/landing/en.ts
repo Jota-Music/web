@@ -53,23 +53,31 @@ export default {
 			},
 			youtube: {
 				title: "YouTube first-class",
-				body: "Search videos, playlists and channels, save them to your home shelf, or paste a link to jump straight in. Fix a wrong match by hand.",
+				body: "Search videos, playlists and channels or paste a link. Sign in inside the app for age-restricted videos and your own private playlists, or import the session your browser already holds. If the audio match is off, fix it by hand.",
 			},
 			player: {
 				title: "Full player",
-				body: "Play/pause, seek, volume, shuffle and repeat, plus a queue you can reorder and prune. Jota picks up where you left off after a restart.",
+				body: "Play/pause, seek, volume, shuffle and repeat, plus a queue you can reorder and prune. Jota preloads the upcoming tracks and picks up where you left off after a restart.",
 			},
 			rooms: {
 				title: "Rooms",
-				body: "Save a room, see who is listening, and sync queue, play/pause, position, shuffle and repeat across devices over your own WebSocket relay.",
+				body: "Save a room, see who is listening, and sync queue, play/pause, position, shuffle and repeat across devices over your own WebSocket relay. Each room keeps its password and relay token, and Jota tells you when a room is full or the host left.",
 			},
 			media: {
 				title: "Native media controls",
 				body: "Media keys, lock-screen and notification controls on desktop and mobile.",
 			},
+			backups: {
+				title: "Your library is a file",
+				body: "Export every playlist, follow and saved track to a JSON file and import it on another device. Autosave writes that file to a folder or to Google Drive or Dropbox, and autoimport keeps the newer copy.",
+			},
+			share: {
+				title: "Share a link",
+				body: "Copy a Spotify or YouTube link for any track, playlist or album and paste it in a chat. Copy one anywhere and Jota offers to open it, so whoever gets it lands on the same page.",
+			},
 			privacy: {
 				title: "Private by default",
-				body: "Data stays local. No accounts, no telemetry, no third-party servers — save the app log from settings when reporting a bug.",
+				body: "No accounts, no telemetry, no third-party servers. Save the app log from settings when reporting a bug.",
 			},
 		},
 		also: {
@@ -78,13 +86,24 @@ export default {
 			languages: "English and Spanish",
 			playlists: "Custom local playlists",
 			following: "Following across sources",
-			local: "Data stays local",
+			compact: "Compact player",
+			discord: "Optional Discord presence",
+			selection: "Multi-select in playlists",
+			backdrop: "Ambient backdrop in the cover's colour",
+			cloud: "Autosave to Drive or Dropbox",
+			local: "Local by default",
 		},
 	},
 	tour: {
 		eyebrow: "In use",
 		title: "Open it, search, press play.",
 		shots: {
+			home: {
+				alt: "Home — saved playlists from Spotify and YouTube",
+				label: "Library",
+				title: "Everything you saved, on one screen.",
+				body: "Saved playlists, albums, follows and song radio from Spotify and YouTube land on the same home screen, so a session starts from what you already had instead of a blank search box.",
+			},
 			search: {
 				alt: "Search across Spotify and YouTube",
 				label: "Search",
