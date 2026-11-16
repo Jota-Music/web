@@ -9,6 +9,7 @@ export default {
 	nav: {
 		features: "Funciones",
 		tour: "En uso",
+		selfhost: "Autoalojado",
 		github: "GitHub",
 		download: "Descargar",
 		language: "Idioma",
@@ -125,6 +126,30 @@ export default {
 			cta: "Jota-Music/relay",
 		},
 		download: "Pruébala: descarga Jota",
+	},
+	selfhost: {
+		eyebrow: "Autoalojado",
+		title: "Tu biblioteca es un archivo tuyo.",
+		body: "Jota guarda playlists, seguidos y ajustes en un único archivo JSON. Se queda en tu dispositivo hasta que decidas a dónde va: una carpeta, un disco sincronizado o ningún sitio.",
+		points: {
+			file: {
+				title: "Un archivo JSON",
+				body: [
+					"Expórtalo e impórtalo a mano desde los ajustes, o deja que la app escriba ",
+					{ code: "jota.backup.json" },
+					" por ti.",
+				],
+			},
+			autosave: {
+				title: "Autoguardado y autoimportación",
+				body: "Apunta a una carpeta (Syncthing, una tarjeta SD) o a una cuenta de Google Drive o Dropbox. Cada dispositivo lee la copia más nueva, así la biblioteca te sigue sin cuentas por nuestra parte.",
+			},
+			pass: {
+				title: "Clave de sesión, opcional",
+				body: "Pon la misma clave en cada dispositivo y las sesiones de Spotify y YouTube viajan cifradas dentro del archivo. Déjala vacía y se quedan en ese dispositivo.",
+			},
+		},
+		note: "El archivo lleva la dirección de tu relay y su token en claro, así que guárdalo donde confíes: cualquiera que pueda abrirlo puede usarlos.",
 	},
 	download: {
 		eyebrow: "Descargar",

@@ -15,12 +15,13 @@ const locale = match(Astro.url.pathname);
 const links = [
 	{ href: "#features", label: t.nav.features },
 	{ href: "#tour", label: t.nav.tour },
+	{ href: "#selfhost", label: t.nav.selfhost },
 ];
 ---
 
 <header class="fixed inset-x-0 top-4 z-50 flex justify-center px-4">
 	<nav
-		class="flex w-full max-w-[44rem] items-center gap-1 rounded-full border border-white/10 bg-paper/70 py-1.5 pr-1.5 pl-1.5 shadow-lg shadow-black/40 backdrop-blur-md"
+		class="flex w-full max-w-176 items-center gap-1 rounded-full border border-white/10 bg-paper/70 py-1.5 pr-1.5 pl-1.5 shadow-lg shadow-black/40 backdrop-blur-md"
 	>
 		<a
 			href="#top"

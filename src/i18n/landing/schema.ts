@@ -40,6 +40,7 @@ export interface Landing {
 	nav: {
 		features: string;
 		tour: string;
+		selfhost: string;
 		github: string;
 		download: string;
 		language: string;
@@ -77,6 +78,13 @@ export interface Landing {
 			cta: string;
 		};
 		download: string;
+	};
+	selfhost: {
+		eyebrow: string;
+		title: string;
+		body: Phrase;
+		points: Record<BackupKey, { title: string; body: Phrase }>;
+		note: Phrase;
 	};
 	download: {
 		eyebrow: string;
