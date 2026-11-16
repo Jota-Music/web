@@ -25,7 +25,7 @@ export default {
 		title: "Tu música, tus reglas.",
 		body: "Una app de streaming de música autoalojada para escritorio y móvil. Explora Spotify, reproduce el audio con YouTube y abre una sala sobre un relay propio.",
 		promises: {
-			cloud: "Sin nube",
+			cloud: "Sin nube obligatoria",
 			tracking: "Sin rastreo",
 			subscriptions: "Sin suscripciones",
 			source: "Código abierto",
@@ -236,7 +236,11 @@ export default {
 			},
 			{
 				q: "¿Mis datos se envían a algún servidor?",
-				a: "No. Los datos se quedan en local. Sin cuentas, sin telemetría, sin servidores de terceros. La reproducción se obtiene en tiempo de ejecución desde tu propia sesión.",
+				a: "A los nuestros, no. No hay cuentas, ni telemetría, ni analítica de terceros, y la reproducción se obtiene en tiempo de ejecución desde tu propia sesión. El único servidor con el que habla Jota es el relay que alojas tú para las Salas, y el autoguardado solo llega a Google Drive o Dropbox si lo activas: por defecto todo es local. Ojo, el archivo de copia lleva la dirección de tu relay y su token en claro.",
+			},
+			{
+				q: "¿Puedo llevarme mi biblioteca conmigo?",
+				a: "Sí. Playlists, seguidos, canciones guardadas y ajustes viven en un único archivo jota.backup.json: expórtalo e impórtalo a mano desde los ajustes, o apunta el autoguardado a una carpeta, Google Drive o Dropbox y deja que la autoimportación se quede con la copia más nueva en cada dispositivo. Si pones una clave de sesión opcional, las sesiones de Spotify y YouTube viajan cifradas dentro del archivo; si la dejas vacía, se quedan en ese dispositivo.",
 			},
 			{
 				q: "¿Por qué Windows / macOS me avisan al descargar?",
@@ -251,14 +255,16 @@ export default {
 				a: "Las Salas sincronizan cola, reproducción, posición, aleatorio y repetición entre dispositivos a través de tu propio relay WebSocket. Mira quién escucha en tiempo real. El relay lo alojas tú mediante Jota-Music/relay.",
 			},
 			{
+				q: "¿Pueden bloquear mi cuenta de Spotify o YouTube?",
+				a: "Pueden. Spotify puede bloquear una cuenta conectada mediante un cliente de terceros como Jota, e iniciar sesión con una cuenta de Google para reproducir audio puede hacer que Google la banee. Jota te avisa en ese momento: usa cuentas que puedas permitirte perder, preferiblemente secundarias. Explorar YouTube sin iniciar sesión no conlleva ese riesgo.",
+			},
+			{
 				q: "¿Jota es oficial?",
 				a: "No. Jota es un cliente independiente y no oficial. No está afiliado, respaldado ni patrocinado por Spotify AB, Google LLC ni ningún sello musical.",
 			},
 		],
 		more: [
-			"Más en la ",
-			{ link: "wiki", label: "wiki" },
-			" o abre una ",
+			"¿Falta algo o no está claro? Abre una ",
 			{ link: "issues", label: "issue" },
 			".",
 		],

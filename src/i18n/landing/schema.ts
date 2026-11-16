@@ -1,4 +1,4 @@
-export type Ref = "sums" | "releases" | "wiki" | "issues" | "author" | "license";
+export type Ref = "sums" | "releases" | "issues" | "author" | "license";
 
 export type Inline = string | { code: string } | { link: Ref; label: string };
 

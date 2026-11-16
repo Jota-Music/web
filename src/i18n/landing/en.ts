@@ -25,7 +25,7 @@ export default {
 		title: "Your music, your rules.",
 		body: "A self-hosted music streaming app for desktop and mobile. Browse Spotify, play the audio through YouTube, and start a room over a relay you own.",
 		promises: {
-			cloud: "No cloud",
+			cloud: "No cloud required",
 			tracking: "No tracking",
 			subscriptions: "No subscriptions",
 			source: "Open source",
@@ -236,7 +236,11 @@ export default {
 			},
 			{
 				q: "Is my data sent to any servers?",
-				a: "No. Data stays local. No accounts, no telemetry, no third-party servers. Playback is fetched at runtime from your own session.",
+				a: "Not to ours. There are no accounts, no telemetry and no third-party analytics, and playback is fetched at runtime from your own session. The only server Jota talks to is the relay you host for Rooms, and autosave only reaches Google Drive or Dropbox if you turn it on — the default is local. Note that the backup file carries your relay address and its token in plain text.",
+			},
+			{
+				q: "Can I take my library with me?",
+				a: "Yes. Playlists, follows, saved tracks and settings live in a single jota.backup.json file: export and import it by hand from settings, or point autosave at a folder, Google Drive or Dropbox and let autoimport keep the newest copy on every device. Set an optional session pass and the Spotify and YouTube sessions travel encrypted inside the file; leave it empty and they stay on that device.",
 			},
 			{
 				q: "Why does Windows / macOS warn me about the download?",
@@ -251,14 +255,16 @@ export default {
 				a: "Rooms sync queue, play/pause, position, shuffle and repeat across devices over your own WebSocket relay. See who's listening in real time. You run the relay yourself via Jota-Music/relay.",
 			},
 			{
+				q: "Can my Spotify or YouTube account be blocked?",
+				a: "It can. Spotify may block an account connected through a third-party client like Jota, and signing a Google account in to play audio can get that account banned by Google. Jota warns you at that point: use accounts you can afford to lose, ideally secondary ones. Browsing YouTube signed out carries none of that.",
+			},
+			{
 				q: "Is Jota official?",
 				a: "No. Jota is an independent, unofficial client. Not affiliated with, endorsed or sponsored by Spotify AB, Google LLC or any music label.",
 			},
 		],
 		more: [
-			"More in the ",
-			{ link: "wiki", label: "wiki" },
-			" or open an ",
+			"Something missing or unclear? Open an ",
 			{ link: "issues", label: "issue" },
 			".",
 		],

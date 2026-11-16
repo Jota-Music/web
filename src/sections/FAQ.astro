@@ -10,7 +10,6 @@ interface Props {
 const { t } = Astro.props;
 
 const links = {
-	wiki: "https://github.com/Jota-Music/jota/wiki",
 	issues: "https://github.com/Jota-Music/jota/issues",
 };
 ---
@@ -41,7 +40,7 @@ const links = {
 				value={t.faq.more}
 				links={links}
 				link="inline-flex items-center gap-1 text-zinc-300 underline decoration-zinc-700 underline-offset-4 transition-colors hover:text-ink"
-				arrows={["wiki", "issues"]}
+				arrows={["issues"]}
 			/>
 		</p>
 	</div>
