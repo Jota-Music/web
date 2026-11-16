@@ -273,7 +273,8 @@ export default {
 		eyebrow: "Story",
 		title: "Share Jota in your stories.",
 		body: "A ready-made Instagram image with the app in a nutshell and a real screenshot of the player.",
-		imageBody: "Open-source music client.\nConnect Spotify, browse YouTube,\nor build your own local library.",
+		imageBody:
+			"Self-hosted music streaming.\nSpotify and YouTube in one player,\nrooms over a relay you own.",
 		imageLink: "LINK HERE",
 		download: "Download PNG",
 		share: "Share",

@@ -273,7 +273,8 @@ export default {
 		eyebrow: "Historia",
 		title: "Comparte Jota en tus historias.",
 		body: "Una imagen lista para Instagram, con el resumen de la app y la captura real del reproductor.",
-		imageBody: "Cliente de música open source.\nConecta Spotify, explora YouTube\no crea tu propia biblioteca local.",
+		imageBody:
+			"Streaming de música autoalojado.\nSpotify y YouTube en un reproductor,\nsalas por tu propio relay.",
 		imageLink: "LINK AQUÍ",
 		download: "Descargar PNG",
 		share: "Compartir",
