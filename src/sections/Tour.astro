@@ -11,6 +11,7 @@ const { t } = Astro.props;
 
 const shots = (
 	[
+		{ src: "/img/screenshot-home.png", key: "home" },
 		{ src: "/img/screenshot-search.png", key: "search" },
 		{ src: "/img/screenshot-rooms.png", key: "rooms" },
 	] as const
@@ -46,8 +47,8 @@ const points = ["code", "catchup", "tune"] as const;
 						<img
 							src={shot.src}
 							alt={shot.alt}
-							width="1119"
-							height="1011"
+							width="1120"
+							height="968"
 							loading="lazy"
 							class="mt-5 w-full rounded-xl border border-zinc-800 bg-paper"
 						/>

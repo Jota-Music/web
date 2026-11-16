@@ -107,8 +107,8 @@ export default {
 			],
 			points: {
 				code: {
-					title: "Join by code",
-					body: "The host shares a short room code and anyone holding it joins. Set a room password too if the code gets passed around.",
+					title: "Save a room, join by code",
+					body: "The host shares a short room code and anyone holding it joins, with an optional room password on top. Jota saves the rooms you join along with their relay token, so checking one or getting back in never means retyping anything.",
 				},
 				catchup: {
 					title: "Late joiners catch up",

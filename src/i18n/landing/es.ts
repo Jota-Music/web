@@ -107,8 +107,8 @@ export default {
 			],
 			points: {
 				code: {
-					title: "Únete con un código",
-					body: "Quien aloja comparte un código corto de sala y cualquiera que lo tenga se une. Puedes poner también una contraseña por si el código circula.",
+					title: "Guarda una sala, únete por código",
+					body: "Quien aloja comparte un código corto de sala y cualquiera que lo tenga se une, con una contraseña opcional por encima. Jota guarda las salas a las que te unes junto con su token de relay, así que comprobarlas o volver a entrar nunca implica reescribir nada.",
 				},
 				catchup: {
 					title: "Quien llega tarde se pone al día",
