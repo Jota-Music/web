@@ -27,7 +27,7 @@ bun run dev:logs
 # type-check
 bun run check
 
-# production build
+# production build (renders story images, then static build)
 bun run build
 
 # preview build locally
@@ -42,11 +42,15 @@ web/
 │   ├── favicon.ico
 │   ├── favicon-32x32.png
 │   ├── apple-touch-icon.png
+│   ├── stories-en.png          # generated story image (1080×1920)
+│   ├── stories-es.png          # generated story image (1080×1920)
 │   └── img/
 │       ├── banner.png          # og:image (1280×640)
 │       ├── screenshot-home.png
 │       ├── screenshot-rooms.png
 │       └── screenshot-search.png
+├── scripts/
+│   └── generate-stories.mjs    # renders stories-{en,es}.png from the copy
 ├── src/
 │   ├── i18n/
 │   │   ├── index.ts            # locale detection + t()
@@ -57,17 +61,25 @@ web/
 │   │       └── schema.ts           # shared phrase contract
 │   ├── layouts/
 │   │   ├── Layout.astro        # root HTML, meta, fonts
+│   │   ├── Backdrop.astro      # ambient glow and rising dust
 │   │   └── Landing.astro       # landing shell (nav, sections, footer)
 │   ├── pages/
-│   │   └── index.astro         # single-page landing
+│   │   ├── index.astro         # landing (en)
+│   │   ├── stories.astro       # share page (en)
+│   │   └── es/
+│   │       ├── index.astro     # landing (es)
+│   │       └── stories.astro   # share page (es)
 │   ├── sections/
-│   │   ├── Nav.astro           # N5 floating pill
-│   │   ├── Hero.astro          # 7/5 split + promise badges
-│   │   ├── Features.astro      # bento grid (11 cards + 6 chips)
-│   │   ├── OpenSource.astro    # 3-col statement
-│   │   ├── Tour.astro          # 2 figures + sticky CTA rail
+│   │   ├── Nav.astro           # floating pill
+│   │   ├── Hero.astro          # split headline + promise badges
+│   │   ├── Features.astro      # bento grid (10 cards + 10 chips)
+│   │   ├── Tour.astro          # 3 annotated screenshots + relay panel
+│   │   ├── Selfhost.astro      # backup file, autosave, session pass
 │   │   ├── Download.astro      # 4 platforms + artifacts
-│   │   └── Footer.astro        # Ft5 statement + links
+│   │   ├── Stories.astro       # story image + copy-link steps
+│   │   ├── FAQ.astro           # question list
+│   │   ├── Lang.astro          # language switcher
+│   │   └── Footer.astro        # statement + links
 │   └── styles/
 │       └── global.css          # @import tailwind + tokens.css
 ├── tokens.css                  # Hallmark token export (@theme)
@@ -95,13 +107,15 @@ Typography: **system sans** (inherited from the Jota app — no webfont).
 
 ## Sections (in DOM order)
 
-1. **Nav** — floating pill (N5), links to sections + GitHub
-2. **Hero** — headline, subhead, 4 badges (No cloud / No tracking / No subscriptions / Open source), dual CTA
-3. **Features** — bento grid with 11 feature cards + 6 inline chips
-4. **Open Source** — 3-column statement pulled from README
-5. **Tour** — two annotated screenshots + sticky CTA rail
+1. **Nav** — floating pill, links to sections + GitHub
+2. **Hero** — headline, subhead, 4 badges (No cloud required / No tracking / No subscriptions / Open source), dual CTA
+3. **Features** — bento grid with 10 feature cards + 10 inline chips
+4. **Tour** — three annotated screenshots + relay panel + sticky CTA rail
+5. **Self-hosted** — library as a JSON file, autosave / autoimport, optional session pass
 6. **Download** — platform matrix (Linux, Android, Windows, macOS) with artifacts + unsigned note
-7. **Footer** — statement + GitHub / Releases / Relay / WARP links
+7. **Stories** — generated story image + copy-link / download steps
+8. **FAQ** — common questions pulled from the app's docs
+9. **Footer** — statement + GitHub / Releases / Relay / WARP links
 
 ## Deployment
 
