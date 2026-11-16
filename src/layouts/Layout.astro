@@ -2,6 +2,7 @@
 import "../styles/global.css";
 import Analytics from "@vercel/analytics/astro";
 import { ClientRouter } from "astro:transitions";
+import Backdrop from "@/layouts/Backdrop.astro";
 import { landing, locales, localizedPath, match, defaultLocale, type Locale } from "@/i18n";
 
 const locale = match(Astro.url.pathname);
@@ -47,7 +48,8 @@ const alternates = [
 		<title>{title}</title>
 		<ClientRouter />
 	</head>
-	<body class="antialiased">
+	<body class="isolate antialiased">
+		<Backdrop />
 		<slot />
 		<dialog
 			id="lang-prompt"

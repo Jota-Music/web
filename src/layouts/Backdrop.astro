@@ -1,0 +1,38 @@
+---
+// Fixed per build, like the app fixes it per launch: a mote that re-rolled its
+// position on every paint would jump. `left` is stratified, one mote per column
+// with a jitter, because independent draws clump and the eye reads the bare
+// patches first. The delay is negative so the field is already full on the
+// first frame instead of filling in over half a minute.
+const DUST = 72;
+const dust = Array.from({ length: DUST }, (_, id) => {
+	const duration = 18 + Math.random() * 16;
+	return {
+		id,
+		left: ((id + Math.random()) / DUST) * 100,
+		top: 55 + Math.random() * 45,
+		size: 2 + Math.random() * 2.5,
+		peak: 0.15 + Math.random() * 0.3,
+		duration,
+		delay: -Math.random() * duration,
+		sway: Math.random() < 0.5,
+	};
+});
+---
+
+<div aria-hidden="true" class="pointer-events-none fixed inset-0 -z-10 overflow-hidden text-accent">
+	<div
+		class="absolute inset-0 bg-[radial-gradient(circle_at_25%_-10%,currentColor,transparent_45%),radial-gradient(circle_at_85%_110%,currentColor,transparent_45%)] opacity-[0.12]"
+	>
+	</div>
+	<div class="motes absolute inset-0 motion-reduce:hidden">
+		{
+			dust.map((mote) => (
+				<span
+					class="absolute rounded-full bg-current [will-change:opacity,transform]"
+					style={`left:${mote.left}%;top:${mote.top}%;width:${mote.size}px;height:${mote.size}px;--peak:${mote.peak};--dur:${mote.duration}s;animation:${mote.sway ? "mote-sway" : "mote"} ${mote.duration}s linear ${mote.delay}s infinite`}
+				/>
+			))
+		}
+	</div>
+</div>

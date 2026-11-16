@@ -30,12 +30,45 @@ a:active {
 	opacity: 0.7;
 }
 
-.hero-bloom {
-	background-image: radial-gradient(
-		55% 100% at 50% 0%,
-		color-mix(in oklab, var(--color-accent) 16%, transparent),
-		transparent 70%
-	);
+/* Dust rising through the glow. Transform and opacity only, so each mote is
+   composited and the main thread is never woken for it. The middle holds one
+   opacity instead of keyframing it, so the per-mote peak can come in as
+   `--peak` and the keyframes stay shared. */
+@keyframes mote {
+	0% {
+		opacity: 0;
+		transform: translate3d(0, 0, 0);
+	}
+	8% {
+		opacity: var(--peak, 0.4);
+	}
+	88% {
+		opacity: var(--peak, 0.4);
+	}
+	100% {
+		opacity: 0;
+		transform: translate3d(0, -60vh, 0);
+	}
+}
+
+@keyframes mote-sway {
+	0% {
+		opacity: 0;
+		transform: translate3d(0, 0, 0);
+	}
+	8% {
+		opacity: var(--peak, 0.4);
+	}
+	50% {
+		transform: translate3d(-16px, -30vh, 0);
+	}
+	88% {
+		opacity: var(--peak, 0.4);
+	}
+	100% {
+		opacity: 0;
+		transform: translate3d(20px, -60vh, 0);
+	}
 }
 
 @media (prefers-reduced-motion: reduce) {
