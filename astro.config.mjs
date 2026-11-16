@@ -8,6 +8,7 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
     resolve: {
+      preserveSymlinks: true,
       alias: { '@': new URL('./src', import.meta.url).pathname },
     },
   },
